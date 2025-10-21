@@ -1,0 +1,73 @@
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, #fdf8dd, #fffbe9);
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 30rem;
+  margin: 0 auto;
+  gap: 10px;
+  margin-bottom: 150px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw + 3rem, 20rem);
+  text-align: center;
+  font-family: Young Serif, serif;
+  text-wrap: nowrap;
+}
+
+h2 {
+  font-size: 25px;
+  text-align: center;
+  font-family: Young Serif, serif;
+}
+
+h3 {
+  font-size: 20px;
+  text-align: left;
+  font-family: Young Serif, serif;
+}
+
+.scroll-img {
+  position: fixed;
+  bottom: -10%;
+  width: auto;
+  height: 400px;
+  transition: bottom 0.8s ease-in-out; /* mjuk scroll */
+  z-index: +1;
+}
+
+.meny {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+ol {
+  margin-left: 25px;
+  padding: 5px;
+}
